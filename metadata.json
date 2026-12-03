@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Ops — Autonomous AI Business OS",
+  "description": "CEO Daily Executive Dashboard and coordinated 4-agent AI Company Operating System with search-grounded market research, Activepieces CRM triage, visual concept studio, and daily social approval workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
